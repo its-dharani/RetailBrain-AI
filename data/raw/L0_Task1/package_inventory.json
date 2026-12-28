@@ -1,0 +1,14 @@
+{
+  "fictional_data": true,
+  "reporting_period": [
+    "2026-12-14",
+    "2026-12-27"
+  ],
+  "expected_reports": 56,
+  "received_reports": 55,
+  "missing_reports": 1,
+  "zero_sales_reports": 1,
+  "counter_export_rows_including_duplicate": 964,
+  "online_export_rows": 235,
+  "manager_summary_rows": 16
+}

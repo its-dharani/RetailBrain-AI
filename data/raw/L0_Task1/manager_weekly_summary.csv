@@ -1,0 +1,17 @@
+week,week_start,week_end,store_id,store_name,product_id,product_name,units_sold,net_sales_inr,source_system,fictional_data
+WEEK_1,2026-12-14,2026-12-20,S001,College Area,P001,White Bread,176,6826.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_1,2026-12-14,2026-12-20,S001,College Area,P002,Whole Wheat Bread,136,6595.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_1,2026-12-14,2026-12-20,S001,College Area,P003,Multigrain Bread,45,2637.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_1,2026-12-14,2026-12-20,S001,College Area,P004,Milk Bread,96,4178.25,Manager Weekly Summary Spreadsheet,YES
+WEEK_1,2026-12-14,2026-12-20,S002,Residential Area,P001,White Bread,164,6428.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_1,2026-12-14,2026-12-20,S002,Residential Area,P002,Whole Wheat Bread,104,5155.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_1,2026-12-14,2026-12-20,S002,Residential Area,P003,Multigrain Bread,67,3969.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_1,2026-12-14,2026-12-20,S002,Residential Area,P004,Milk Bread,62,2763.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_2,2026-12-21,2026-12-27,S001,College Area,P001,White Bread,209,8188.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_2,2026-12-21,2026-12-27,S001,College Area,P002,Whole Wheat Bread,67,3290.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_2,2026-12-21,2026-12-27,S001,College Area,P003,Multigrain Bread,86,5058.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_2,2026-12-21,2026-12-27,S001,College Area,P004,Milk Bread,89,3964.5,Manager Weekly Summary Spreadsheet,YES
+WEEK_2,2026-12-21,2026-12-27,S002,Residential Area,P001,White Bread,158,6218.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_2,2026-12-21,2026-12-27,S002,Residential Area,P002,Whole Wheat Bread,48,2347.5,Manager Weekly Summary Spreadsheet,YES
+WEEK_2,2026-12-21,2026-12-27,S002,Residential Area,P003,Multigrain Bread,56,3282.0,Manager Weekly Summary Spreadsheet,YES
+WEEK_2,2026-12-21,2026-12-27,S002,Residential Area,P004,Milk Bread,94,4171.5,Manager Weekly Summary Spreadsheet,YES

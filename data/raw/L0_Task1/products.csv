@@ -1,0 +1,5 @@
+product_id,product_name,regular_price_inr,fictional_data
+P001,White Bread,40,YES
+P002,Whole Wheat Bread,50,YES
+P003,Multigrain Bread,60,YES
+P004,Milk Bread,45,YES

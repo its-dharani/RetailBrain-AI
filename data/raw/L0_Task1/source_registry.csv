@@ -1,0 +1,8 @@
+source_id,file_name,source_name,description,data_origin
+SRC01,counter_sales_export.csv,Counter POS export,Transaction/item-line records; contains one intentional duplicate upload row,Fictional
+SRC02,online_orders_export.csv,Online ordering export,"Online transaction/item-line records, including a college event bulk order",Fictional
+SRC03,daily_report_register.csv,Daily Store Reporting Portal,Expected report register for every store/channel/day; includes one zero report and one missing report,Fictional
+SRC04,manager_weekly_summary.csv,Manager Weekly Summary Spreadsheet,Weekly product/store totals; independently prepared summary for comparison,Fictional
+REF01,stores.csv,Business master data,Store identifiers and store profiles,Fictional
+REF02,products.csv,Product master data,Product identifiers and regular prices,Fictional
+REF03,sales_channels.csv,Channel master data,Sales channel identifiers,Fictional
